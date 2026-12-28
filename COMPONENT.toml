@@ -1,0 +1,17 @@
+[component]
+name = "watch"
+tier = 1
+stability = "beta"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "Periodically execute a command and display its output: interval scheduling, alternate-screen redraw, change/error/equexit exits, diff highlighting"
+upstream = ["procps-ng"]
+
+[contract]
+provides = ["watch", "sigmaos-watch", "command-monitor"]
+depends_on = []
+
+[maturity]
+status = "Beta"
+test_evidence = "29 tests green; live-verified vs procps-ng 4.0.4 watch for -g/-e/-q/-t/-n/-b/-d frame semantics"
+next_milestone = "ncurses-faithful diff redraw; --color interpretation modes"
