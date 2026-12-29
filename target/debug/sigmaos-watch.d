@@ -1,1 +1,0 @@
-/home/aaryansinghchauhan/sigmaos-work/SigmaOS-watch/target/debug/sigmaos-watch: /home/aaryansinghchauhan/sigmaos-work/SigmaOS-watch/src/lib.rs /home/aaryansinghchauhan/sigmaos-work/SigmaOS-watch/src/main.rs
