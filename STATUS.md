@@ -1,4 +1,4 @@
-# STATUS — sigmaos-SigmaOS-watch
+# STATUS — sigmaos-watch
 
 **Status:** Beta — implemented, tested, live-verified.
 

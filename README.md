@@ -1,4 +1,4 @@
-# sigmaos-SigmaOS-watch
+# sigmaos-watch
 
 Periodically execute a command and display its output — a Rust port
 of the procps-ng `watch(1)` utility.
