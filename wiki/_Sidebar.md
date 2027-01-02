@@ -1,6 +1,7 @@
 ## SigmaOS-watch
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-watch — Development Plan
 - [watch_Wiki](watch_Wiki.md) — SigmaOS-watch Component Wiki
 
 ## Fleet
