@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-watch"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/sigmaos_watch" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/sigmaos-watch" \
         "${STAGE}/usr/bin/sigmaos-watch"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-watch/copyright"
